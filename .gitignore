@@ -1,0 +1,64 @@
+####################################
+# Environment & Secrets (CRITICAL)
+####################################
+.env
+.env.*
+*.env
+*.env.*
+functions/.env.yaml
+
+# Service account / credentials
+clinicflow-sa-key.json
+*sa-key*.json
+*.key.json
+*.pem
+*.p12
+
+####################################
+# Node.js
+####################################
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+####################################
+# Build / Coverage
+####################################
+dist/
+build/
+coverage/
+
+####################################
+# Firebase / GCP
+####################################
+.firebase/
+.firebaserc
+.gcloudignore
+
+####################################
+# Logs
+####################################
+logs/
+*.log
+
+####################################
+# OS / Editor
+####################################
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+####################################
+# Database (local artifacts only)
+####################################
+*.sqlite
+*.db
+
+####################################
+# Optional local-only config
+####################################
+config/*.local.json
+
